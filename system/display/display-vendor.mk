@@ -16,7 +16,7 @@ PRODUCT_COPY_FILES += \
     vendor/qcom/common/system/display/proprietary/system/lib64/libgpppreprocessing.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libgpppreprocessing.so \
     vendor/qcom/common/system/display/proprietary/system/lib64/libgpptxr.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libgpptxr.so \
     vendor/qcom/common/system/display/proprietary/system/lib64/libgppvppgfrcplussession.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libgppvppgfrcplussession.so \
-    vendor/qcom/common/system/display/proprietary/system/lib64/vendor.qti.hardware.hexlp-V2-ndk.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/vendor.qti.hardware.hexlp-V2-ndk.so \
+    vendor/qcom/common/system/display/proprietary/system/lib64/vendor.qti.hardware.hexlp-V3-ndk.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/vendor.qti.hardware.hexlp-V3-ndk.so \
     vendor/qcom/common/system/display/proprietary/system_ext/lib64/libsd_sdk_display.qti.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib64/libsd_sdk_display.qti.so \
     vendor/qcom/common/system/display/proprietary/system_ext/lib64/libsdm-disp-apis.qti.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib64/libsdm-disp-apis.qti.so \
     vendor/qcom/common/system/display/proprietary/system_ext/lib64/vendor.display.color@1.0.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib64/vendor.display.color@1.0.so \
